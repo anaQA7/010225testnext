@@ -1,0 +1,80 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Manrope:wght@400;500;600&family=Space+Grotesk:wght@600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 36 100% 99%;
+    --foreground: 16 7% 16%;
+    --card: 30 25% 97%;
+    --card-foreground: 16 7% 16%;
+    --popover: 36 100% 99%;
+    --popover-foreground: 16 7% 16%;
+    --primary: 357 100% 67%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 174 100% 33%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 30 25% 97%;
+    --muted-foreground: 0 0% 45%;
+    --accent: 357 100% 67%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 89.8%;
+    --input: 0 0% 89.8%;
+    --ring: 357 100% 67%;
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: 16 7% 16%;
+    --foreground: 36 100% 99%;
+    --card: 0 0% 12%;
+    --card-foreground: 36 100% 99%;
+    --popover: 16 7% 16%;
+    --popover-foreground: 36 100% 99%;
+    --primary: 357 100% 67%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 174 100% 33%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 0 0% 12%;
+    --muted-foreground: 0 0% 64%;
+    --accent: 357 100% 67%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 20%;
+    --input: 0 0% 20%;
+    --ring: 357 100% 67%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Manrope', sans-serif;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Fraunces', serif;
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: 'Fraunces', serif;
+  }
+  .font-body {
+    font-family: 'Manrope', sans-serif;
+  }
+  .font-data {
+    font-family: 'Space Grotesk', sans-serif;
+  }
+  .bg-grain {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='400' viewBox='0 0 400 400'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' /%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.03' /%3E%3C/svg%3E");
+  }
+}
